@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rooster Route</string>
+
+    <string name="splash_title">ROOSTER ROUTE</string>
+    <string name="splash_subtitle">PLAN THE PATH. BEAT THE GATES.</string>
+    <string name="loading">LOADING...</string>
+
+    <string name="menu_title">ROOSTER ROUTE</string>
+    <string name="menu_tagline">DRAW THE SAFE PATH HOME</string>
+    <string name="menu_first_run">FIRST RUN - THREE SACKS, ONE COOP.</string>
+    <string name="age_notice">18+ VISUAL STYLE ONLY. NO REAL MONEY.</string>
+
+    <string name="play">PLAY</string>
+    <string name="levels">LEVELS</string>
+    <string name="how_to_play">HOW TO PLAY</string>
+    <string name="menu">MENU</string>
+    <string name="back">BACK</string>
+    <string name="pause">PAUSE</string>
+    <string name="resume">RESUME</string>
+    <string name="go">GO</string>
+    <string name="undo">UNDO</string>
+    <string name="clear">CLEAR</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="next_route">NEXT ROUTE</string>
+
+    <string name="chip_forecast_on">FORECAST ON</string>
+    <string name="chip_forecast_off">FORECAST OFF</string>
+    <string name="chip_markers_on">MARKERS ON</string>
+    <string name="chip_markers_off">MARKERS OFF</string>
+
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="state_open">OPEN</string>
+    <string name="state_commit">RUN THE ROUTE</string>
+    <string name="state_hold">HOLD POSITION</string>
+
+    <string name="stat_best">BEST</string>
+    <string name="stat_won">WON</string>
+    <string name="stat_farm">FARM</string>
+    <string name="stat_sacks">SACKS</string>
+    <string name="stat_stride">STRIDE</string>
+    <string name="stat_gates">GATES</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_turns">TURNS</string>
+
+    <string name="value_fraction">%1$d/%2$d</string>
+    <string name="route_label">ROUTE %1$d</string>
+    <string name="best_turns">BEST %1$d</string>
+    <string name="best_score_line">BEST SCORE %1$d</string>
+    <string name="route_new">NEW</string>
+    <string name="locked">LOCKED</string>
+
+    <string name="game_hint">TAP NEXT TILES TO DRAW THE ROUTE &#183; TAP GO TO RUN</string>
+    <string name="hint_need_sacks">THE COOP NEEDS ALL THREE SACKS</string>
+    <string name="plotting">PLOTTING THE ROUTE...</string>
+
+    <string name="pause_title">ROUTE PAUSED</string>
+    <string name="pause_body">THE GATES WAIT WHILE YOU DO.</string>
+
+    <string name="over_win">HOME BEFORE DUSK</string>
+    <string name="over_tractor">THE TRACTOR GOT THERE FIRST</string>
+    <string name="over_dog">THE DOG CUT THE ROUTE</string>
+    <string name="over_gates">THE GATES CLOSED</string>
+    <string name="over_short">THE COOP WANTED ALL THREE</string>
+
+    <string name="levels_title">ROUTES</string>
+    <string name="howto_title">HOW TO PLAY</string>
+
+    <string name="rule_1">TAP TILES NEXT TO THE ROOSTER TO DRAW A ROUTE.</string>
+    <string name="rule_2">TAP GO TO RUN IT. AN EMPTY ROUTE HOLDS POSITION.</string>
+    <string name="rule_3">EVERY TURN THE TRACTORS AND THE DOG MOVE ONE TILE.</string>
+    <string name="rule_4">PICK UP ALL THREE SACKS, THEN REACH THE COOP.</string>
+    <string name="rule_5">THE GATES COUNTER DROPS EVERY TURN. AT ZERO THE COOP SHUTS.</string>
+
+    <string name="legend_field">FIELD - COSTS ONE STRIDE</string>
+    <string name="legend_mud">MUD - COSTS TWO STRIDE</string>
+    <string name="legend_hay">HAY - ONE FREE ESCAPE</string>
+    <string name="legend_gate">GATE - OPEN EVERY OTHER TURN</string>
+    <string name="legend_fence">FENCE - NEVER PASSABLE</string>
+    <string name="legend_tractor">TRACTOR - PATROLS A LANE</string>
+    <string name="legend_dog">DOG - CHASES INSIDE ITS YARD</string>
+    <string name="legend_rooster">ROOSTER - THE PIECE YOU ROUTE</string>
+    <string name="legend_sack">FEED SACK - COLLECT ALL THREE</string>
+    <string name="legend_coop">COOP - THE WAY HOME</string>
+
+    <string name="marker_tractor">T</string>
+    <string name="marker_dog">D</string>
+    <string name="star_glyph">&#9733;</string>
+
+    <string name="cd_rooster">THE ROOSTER ON THE BOARD</string>
+    <string name="cd_tractor">A PATROLLING TRACTOR</string>
+    <string name="cd_dog">THE GUARD DOG</string>
+    <string name="cd_sack">A FEED SACK TO COLLECT</string>
+    <string name="cd_coop">THE COOP GOAL TILE</string>
+</resources>
